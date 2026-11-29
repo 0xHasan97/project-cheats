@@ -25,6 +25,7 @@ plus a link back to the original source and full credit to its author.
 | [`project-lightning/`](project-lightning/) | **Project Lightning** `v5.1.0.0` | Game library manager & downloader | [LightnigFast/Project-Lightning](https://github.com/LightnigFast/Project-Lightning) |
 | [`idm-crack/`](idm-crack/) | **IDM 6.4x Crack** `v20.7` | IDM / Windows / Office / WinRAR | Ali.Dbg (no public repo) |
 | [`discord-auto-quest/`](discord-auto-quest/) | **Orion** `v4.10.11` | Discord auto quest complete | syntt_ (no public repo) |
+| [`tokky-ap/`](tokky-ap/) | **Tokky** | Azure Promilia | [imtokky/Tokky-AP](https://github.com/imtokky/Tokky-AP) |
 
 ---
 
@@ -47,6 +48,7 @@ and the build ships as `Release.rar` exactly as the authors publish it.
 | **Project Lightning** | `5.1.0.0` | `ProjectLightningInstaller-v5.exe` · `ProjectLightningInstaller.AppImage` | [`Project-Lightning-v5.1.0.0`](https://github.com/0xHasan97/project-cheats/releases/tag/Project-Lightning-v5.1.0.0) |
 | **IDM 6.4x Crack** | `20.7` | `IDM-6.4x-Crack-v20.7.zip` | [`IDM-Crack-v20.7`](https://github.com/0xHasan97/project-cheats/releases/tag/IDM-Crack-v20.7) |
 | **Orion** — Discord auto quest | `4.10.11` | `Orion-Auto-Quest-v4.10.11.zip` | [`Orion-Auto-Quest-v4.10.11`](https://github.com/0xHasan97/project-cheats/releases/tag/Orion-Auto-Quest-v4.10.11) |
+| **Tokky** — Azure Promilia | `0.1.1` | `Tokky-AP0.1.1.zip` | [`Tokky-AP-v0.1.1`](https://github.com/0xHasan97/project-cheats/releases/tag/Tokky-AP-v0.1.1) |
 
 ---
 
